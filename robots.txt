@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://niltoncds.github.io/levelingpoe1/sitemap.xml
